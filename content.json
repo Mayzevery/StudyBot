@@ -54,8 +54,41 @@
           ],
           "correct": 2,
           "explanation": "При делении целых чисел дробная часть отбрасывается."
+        },
+        {
+          "text": "Что объявляет const?",
+          "options": [
+            "Неизменяемое значение",
+            "Обычную переменную",
+            "Массив"
+          ],
+          "correct": 0,
+          "explanation": "Значение const задаётся один раз."
+        },
+        {
+          "text": "Как преобразовать строку \"42\" в int?",
+          "options": [
+            "int.Parse(\"42\")",
+            "int(\"42\")",
+            "\"42\".int"
+          ],
+          "correct": 0,
+          "explanation": "Parse разбирает строку; безопаснее TryParse."
+        },
+        {
+          "text": "Значение int по умолчанию в поле класса:",
+          "options": [
+            "0",
+            "null",
+            "-1"
+          ],
+          "correct": 0,
+          "explanation": "Числовые поля инициализируются нулём."
         }
-      ]
+      ],
+      "task": "Даны цена 120 и количество 3. Выведите сумму.",
+      "solution": "int price = 120, count = 3;\nConsole.WriteLine(price * count); // 360",
+      "link": "https://learn.microsoft.com/ru-ru/dotnet/csharp/language-reference/builtin-types/built-in-types"
     },
     {
       "id": "flow",
@@ -111,8 +144,41 @@
           ],
           "correct": 2,
           "explanation": "&& истинно, только если истинны обе части."
+        },
+        {
+          "text": "Что делает continue?",
+          "options": [
+            "Переходит к следующему повтору",
+            "Выходит из цикла",
+            "Перезапускает цикл с начала"
+          ],
+          "correct": 0,
+          "explanation": "Остаток тела пропускается."
+        },
+        {
+          "text": "Что выбирает один вариант из многих по значению?",
+          "options": [
+            "switch",
+            "foreach",
+            "while"
+          ],
+          "correct": 0,
+          "explanation": "switch удобнее цепочки if."
+        },
+        {
+          "text": "Что вернёт true || false?",
+          "options": [
+            "true",
+            "false",
+            "Ошибку"
+          ],
+          "correct": 0,
+          "explanation": "Для ИЛИ достаточно одной истины."
         }
-      ]
+      ],
+      "task": "Выведите чётные числа от 1 до 10.",
+      "solution": "for (int i = 2; i <= 10; i += 2)\n    Console.WriteLine(i);",
+      "link": "https://learn.microsoft.com/ru-ru/dotnet/csharp/language-reference/statements/iteration-statements"
     },
     {
       "id": "oop",
@@ -168,8 +234,41 @@
           ],
           "correct": 1,
           "explanation": "Конструктор задаёт начальное состояние."
+        },
+        {
+          "text": "Что такое свойство?",
+          "options": [
+            "Член класса с get и set",
+            "Локальная переменная",
+            "Имя файла"
+          ],
+          "correct": 0,
+          "explanation": "Свойство управляет доступом к данным."
+        },
+        {
+          "text": "Каким словом метод разрешают переопределить?",
+          "options": [
+            "virtual",
+            "static",
+            "sealed"
+          ],
+          "correct": 0,
+          "explanation": "В наследнике пишут override."
+        },
+        {
+          "text": "Что означает static?",
+          "options": [
+            "Член принадлежит классу",
+            "Значение нельзя менять",
+            "Метод закрытый"
+          ],
+          "correct": 0,
+          "explanation": "Для вызова объект не нужен."
         }
-      ]
+      ],
+      "task": "Создайте класс Book с названием и методом вывода.",
+      "solution": "class Book\n{\n    public string Title = \"\";\n    public void Print() => Console.WriteLine(Title);\n}",
+      "link": "https://learn.microsoft.com/ru-ru/dotnet/csharp/fundamentals/types/classes"
     },
     {
       "id": "arrays",
@@ -225,8 +324,41 @@
           ],
           "correct": 0,
           "explanation": "Для изменяемого размера используют List<T>."
+        },
+        {
+          "text": "Индекс последнего элемента массива из n элементов:",
+          "options": [
+            "n - 1",
+            "n",
+            "n + 1"
+          ],
+          "correct": 0,
+          "explanation": "Отсчёт идёт с нуля."
+        },
+        {
+          "text": "Что вызовет обращение за границу массива?",
+          "options": [
+            "IndexOutOfRangeException",
+            "Вернётся 0",
+            "Массив расширится"
+          ],
+          "correct": 0,
+          "explanation": "Проверяйте индекс."
+        },
+        {
+          "text": "Что удаляет все элементы List<T>?",
+          "options": [
+            "Clear()",
+            "Delete()",
+            "Empty()"
+          ],
+          "correct": 0,
+          "explanation": "Clear очищает список."
         }
-      ]
+      ],
+      "task": "Найдите наибольшее число в массиве.",
+      "solution": "int[] a = { 3, 9, 2 };\nint max = a[0];\nforeach (var x in a) if (x > max) max = x;",
+      "link": "https://learn.microsoft.com/ru-ru/dotnet/csharp/language-reference/builtin-types/arrays"
     },
     {
       "id": "methods",
@@ -282,8 +414,41 @@
           ],
           "correct": 1,
           "explanation": "Метод складывает два числа."
+        },
+        {
+          "text": "Что такое рекурсия?",
+          "options": [
+            "Метод вызывает сам себя",
+            "Два метода с одним именем",
+            "Метод без параметров"
+          ],
+          "correct": 0,
+          "explanation": "Нужно условие выхода."
+        },
+        {
+          "text": "Что делает параметр out?",
+          "options": [
+            "Возвращает значение через параметр",
+            "Запрещает изменение",
+            "Делает метод статическим"
+          ],
+          "correct": 0,
+          "explanation": "Пример: int.TryParse."
+        },
+        {
+          "text": "Как задать значение параметра по умолчанию?",
+          "options": [
+            "void F(int x = 1)",
+            "void F(int x : 1)",
+            "void F(default x)"
+          ],
+          "correct": 0,
+          "explanation": "Такой аргумент можно не передавать."
         }
-      ]
+      ],
+      "task": "Напишите метод, считающий факториал.",
+      "solution": "int Fact(int n) => n <= 1 ? 1 : n * Fact(n - 1);",
+      "link": "https://learn.microsoft.com/ru-ru/dotnet/csharp/programming-guide/classes-and-structs/methods"
     },
     {
       "id": "errors",
@@ -339,9 +504,584 @@
           ],
           "correct": 0,
           "explanation": "Строка не является числом."
+        },
+        {
+          "text": "Что лучше для проверки ввода числа?",
+          "options": [
+            "int.TryParse",
+            "Пустой catch",
+            "goto"
+          ],
+          "correct": 0,
+          "explanation": "TryParse не бросает исключение."
+        },
+        {
+          "text": "Базовый класс исключений:",
+          "options": [
+            "Exception",
+            "Error",
+            "Fault"
+          ],
+          "correct": 0,
+          "explanation": "От него наследуются все исключения."
+        },
+        {
+          "text": "Чем плох пустой catch?",
+          "options": [
+            "Скрывает ошибку",
+            "Не компилируется",
+            "Замедляет запуск"
+          ],
+          "correct": 0,
+          "explanation": "Ошибку нужно обработать или записать."
         }
-      ]
+      ],
+      "task": "Безопасно прочитайте число с клавиатуры.",
+      "solution": "if (int.TryParse(Console.ReadLine(), out var n))\n    Console.WriteLine(n);\nelse\n    Console.WriteLine(\"Не число\");",
+      "link": "https://learn.microsoft.com/ru-ru/dotnet/csharp/fundamentals/exceptions/"
+    },
+    {
+      "id": "strings",
+      "title": "Строки",
+      "lesson": "Строка (string) — неизменяемая последовательность символов.\n\nstring s = \"Hello\";\nint n = s.Length;              // 5\nstring up = s.ToUpper();       // HELLO\nstring part = s.Substring(0, 2); // He\nstring msg = $\"Итого: {n}\";    // интерполяция\n\nДля множества склеиваний в цикле используют StringBuilder.",
+      "questions": [
+        {
+          "text": "Можно ли изменить символ строки по индексу?",
+          "options": [
+            "Нет, строки неизменяемы",
+            "Да, всегда",
+            "Только первый"
+          ],
+          "correct": 0,
+          "explanation": "Методы возвращают новую строку."
+        },
+        {
+          "text": "Что делает знак $ перед строкой?",
+          "options": [
+            "Включает интерполяцию",
+            "Делает строку константой",
+            "Отключает экранирование"
+          ],
+          "correct": 0,
+          "explanation": "Выражения пишут в фигурных скобках."
+        },
+        {
+          "text": "Что вернёт \"abc\".Length?",
+          "options": [
+            "3",
+            "2",
+            "4"
+          ],
+          "correct": 0,
+          "explanation": "Length — число символов."
+        },
+        {
+          "text": "Что использовать для многих склеиваний?",
+          "options": [
+            "StringBuilder",
+            "char",
+            "decimal"
+          ],
+          "correct": 0,
+          "explanation": "Не создаётся лишних строк."
+        },
+        {
+          "text": "Что вернёт \"Hello\".ToUpper()?",
+          "options": [
+            "HELLO",
+            "hello",
+            "Hello"
+          ],
+          "correct": 0,
+          "explanation": "Все буквы станут заглавными."
+        },
+        {
+          "text": "Какой метод делит строку на части?",
+          "options": [
+            "Split",
+            "Cut",
+            "Divide"
+          ],
+          "correct": 0,
+          "explanation": "Split возвращает массив строк."
+        }
+      ],
+      "task": "Переверните строку.",
+      "solution": "var s = \"abc\";\nvar r = new string(s.Reverse().ToArray()); // cba",
+      "link": "https://learn.microsoft.com/ru-ru/dotnet/csharp/programming-guide/strings/"
+    },
+    {
+      "id": "interfaces",
+      "title": "Интерфейсы и абстракция",
+      "lesson": "Интерфейс задаёт, что умеет объект, не уточняя как.\n\ninterface IShape\n{\n    double Area();\n}\n\nclass Square : IShape\n{\n    public double Side;\n    public double Area() => Side * Side;\n}\n\nКласс реализует много интерфейсов, но наследует только один класс. Абстрактный класс нельзя создать через new.",
+      "questions": [
+        {
+          "text": "Сколько интерфейсов может реализовать класс?",
+          "options": [
+            "Любое количество",
+            "Только один",
+            "Не больше двух"
+          ],
+          "correct": 0,
+          "explanation": "Наследуемый класс при этом один."
+        },
+        {
+          "text": "Можно ли создать объект абстрактного класса?",
+          "options": [
+            "Нет",
+            "Да, через new",
+            "Только один"
+          ],
+          "correct": 0,
+          "explanation": "Создают объекты наследников."
+        },
+        {
+          "text": "С какой буквы принято начинать имя интерфейса?",
+          "options": [
+            "I",
+            "A",
+            "T"
+          ],
+          "correct": 0,
+          "explanation": "Например, IDisposable."
+        },
+        {
+          "text": "Что обязан сделать класс с интерфейсом?",
+          "options": [
+            "Реализовать его члены",
+            "Стать абстрактным",
+            "Иметь статический конструктор"
+          ],
+          "correct": 0,
+          "explanation": "Иначе будет ошибка компиляции."
+        },
+        {
+          "text": "Каким словом переопределяют метод?",
+          "options": [
+            "override",
+            "new class",
+            "base"
+          ],
+          "correct": 0,
+          "explanation": "override заменяет virtual или abstract метод."
+        },
+        {
+          "text": "Что даёт полиморфизм?",
+          "options": [
+            "Один вызов — разное поведение",
+            "Быструю компиляцию",
+            "Скрытие файлов"
+          ],
+          "correct": 0,
+          "explanation": "Работа идёт через общий тип."
+        }
+      ],
+      "task": "Опишите интерфейс ISound и класс Cat.",
+      "solution": "interface ISound { string Say(); }\nclass Cat : ISound\n{\n    public string Say() => \"Мяу\";\n}",
+      "link": "https://learn.microsoft.com/ru-ru/dotnet/csharp/fundamentals/types/interfaces"
+    },
+    {
+      "id": "linq",
+      "title": "LINQ",
+      "lesson": "LINQ — запросы к коллекциям прямо в C#.\n\nint[] n = { 1, 2, 3, 4 };\nvar even = n.Where(x => x % 2 == 0);  // 2, 4\nvar sq = n.Select(x => x * x);        // 1, 4, 9, 16\nint sum = n.Sum();                    // 10\nvar sorted = n.OrderByDescending(x => x);\n\nx => x * x — лямбда-выражение.",
+      "questions": [
+        {
+          "text": "Какой метод фильтрует элементы?",
+          "options": [
+            "Where",
+            "Select",
+            "Sum"
+          ],
+          "correct": 0,
+          "explanation": "Where оставляет подходящие."
+        },
+        {
+          "text": "Какой метод преобразует элементы?",
+          "options": [
+            "Select",
+            "Where",
+            "Count"
+          ],
+          "correct": 0,
+          "explanation": "Select строит новую последовательность."
+        },
+        {
+          "text": "Что такое x => x * 2?",
+          "options": [
+            "Лямбда-выражение",
+            "Сравнение",
+            "Объявление класса"
+          ],
+          "correct": 0,
+          "explanation": "Короткая запись функции."
+        },
+        {
+          "text": "Что вернёт new[]{1,2,3}.Sum()?",
+          "options": [
+            "6",
+            "3",
+            "123"
+          ],
+          "correct": 0,
+          "explanation": "Сумма элементов."
+        },
+        {
+          "text": "Что делает OrderBy?",
+          "options": [
+            "Сортирует по возрастанию",
+            "Группирует",
+            "Удаляет повторы"
+          ],
+          "correct": 0,
+          "explanation": "Для убывания есть OrderByDescending."
+        },
+        {
+          "text": "Что вернёт First() для пустой коллекции?",
+          "options": [
+            "Исключение",
+            "0",
+            "null всегда"
+          ],
+          "correct": 0,
+          "explanation": "FirstOrDefault вернёт значение по умолчанию."
+        }
+      ],
+      "task": "Получите квадраты положительных чисел.",
+      "solution": "var r = numbers.Where(x => x > 0)\n               .Select(x => x * x);",
+      "link": "https://learn.microsoft.com/ru-ru/dotnet/csharp/linq/"
+    },
+    {
+      "id": "async",
+      "title": "Асинхронность",
+      "lesson": "async/await позволяют ждать долгие операции (сеть, файлы), не блокируя программу.\n\nasync Task<string> LoadAsync()\n{\n    using var http = new HttpClient();\n    return await http.GetStringAsync(\"https://example.com\");\n}\n\nTelegram-бот всё время ждёт сеть, поэтому его методы асинхронные.",
+      "questions": [
+        {
+          "text": "Что делает await?",
+          "options": [
+            "Ждёт задачу, не блокируя поток",
+            "Создаёт новый процесс",
+            "Останавливает программу"
+          ],
+          "correct": 0,
+          "explanation": "Поток может выполнять другую работу."
+        },
+        {
+          "text": "Что возвращает async-метод без результата?",
+          "options": [
+            "Task",
+            "int",
+            "string"
+          ],
+          "correct": 0,
+          "explanation": "async void нужен только для событий."
+        },
+        {
+          "text": "Каким словом помечают асинхронный метод?",
+          "options": [
+            "async",
+            "await",
+            "task"
+          ],
+          "correct": 0,
+          "explanation": "Внутри него можно писать await."
+        },
+        {
+          "text": "Что вернёт async Task<int> после await?",
+          "options": [
+            "int",
+            "Task<Task>",
+            "void"
+          ],
+          "correct": 0,
+          "explanation": "await извлекает результат."
+        },
+        {
+          "text": "Где асинхронность особенно полезна?",
+          "options": [
+            "Сеть и файлы",
+            "Сложение двух чисел",
+            "Объявление переменной"
+          ],
+          "correct": 0,
+          "explanation": "Это операции с ожиданием."
+        },
+        {
+          "text": "Что ждёт несколько задач сразу?",
+          "options": [
+            "Task.WhenAll",
+            "Task.Run(1)",
+            "Thread.Stop"
+          ],
+          "correct": 0,
+          "explanation": "WhenAll завершается после всех задач."
+        }
+      ],
+      "task": "Подождите секунду и выведите текст.",
+      "solution": "await Task.Delay(1000);\nConsole.WriteLine(\"Готово\");",
+      "link": "https://learn.microsoft.com/ru-ru/dotnet/csharp/asynchronous-programming/"
+    },
+    {
+      "id": "files",
+      "title": "Файлы и JSON",
+      "lesson": "Работа с файлами:\nFile.WriteAllText(\"a.txt\", \"Привет\");\nstring text = File.ReadAllText(\"a.txt\");\nbool ok = File.Exists(\"a.txt\");\n\nJSON:\nstring json = JsonSerializer.Serialize(student);\nvar s = JsonSerializer.Deserialize<Student>(json);\n\nЭтот бот хранит уроки и вопросы в content.json.",
+      "questions": [
+        {
+          "text": "Какой метод читает весь файл в строку?",
+          "options": [
+            "File.ReadAllText",
+            "File.Open.Text",
+            "File.Get"
+          ],
+          "correct": 0,
+          "explanation": "Метод сразу закрывает файл."
+        },
+        {
+          "text": "Что делает Serialize?",
+          "options": [
+            "Объект превращает в JSON",
+            "JSON в объект",
+            "Удаляет файл"
+          ],
+          "correct": 0,
+          "explanation": "Обратно — Deserialize."
+        },
+        {
+          "text": "Что проверяет File.Exists?",
+          "options": [
+            "Есть ли файл",
+            "Пуст ли файл",
+            "Размер файла"
+          ],
+          "correct": 0,
+          "explanation": "Возвращает bool."
+        },
+        {
+          "text": "Зачем нужен using перед объектом?",
+          "options": [
+            "Освободить ресурс",
+            "Ускорить цикл",
+            "Сделать копию"
+          ],
+          "correct": 0,
+          "explanation": "Вызывается Dispose."
+        },
+        {
+          "text": "Что такое JSON?",
+          "options": [
+            "Текстовый формат данных",
+            "Язык программирования",
+            "База данных"
+          ],
+          "correct": 0,
+          "explanation": "Пары ключ-значение и массивы."
+        },
+        {
+          "text": "Что делает File.AppendAllText?",
+          "options": [
+            "Дописывает в конец",
+            "Перезаписывает",
+            "Переименовывает"
+          ],
+          "correct": 0,
+          "explanation": "WriteAllText перезаписывает файл."
+        }
+      ],
+      "task": "Запишите строку в файл и прочитайте её.",
+      "solution": "File.WriteAllText(\"note.txt\", \"C#\");\nConsole.WriteLine(File.ReadAllText(\"note.txt\"));",
+      "link": "https://learn.microsoft.com/ru-ru/dotnet/standard/serialization/system-text-json/how-to"
+    },
+    {
+      "id": "db",
+      "title": "Базы данных и SQL",
+      "lesson": "База данных хранит информацию между запусками. SQLite — база в одном файле.\n\nCREATE TABLE users (id INTEGER PRIMARY KEY, name TEXT);\nINSERT INTO users (name) VALUES ('Айбек');\nSELECT name FROM users WHERE id = 1;\n\nЗначения передают параметрами ($name), а не склейкой строк: это защита от SQL-инъекций.",
+      "questions": [
+        {
+          "text": "Какая команда читает данные?",
+          "options": [
+            "SELECT",
+            "INSERT",
+            "DROP"
+          ],
+          "correct": 0,
+          "explanation": "SELECT выбирает строки."
+        },
+        {
+          "text": "Что такое PRIMARY KEY?",
+          "options": [
+            "Уникальный идентификатор строки",
+            "Пароль базы",
+            "Первая таблица"
+          ],
+          "correct": 0,
+          "explanation": "Значения не повторяются."
+        },
+        {
+          "text": "Как защититься от SQL-инъекций?",
+          "options": [
+            "Параметры запроса",
+            "Склеивать строки",
+            "Убрать WHERE"
+          ],
+          "correct": 0,
+          "explanation": "Данные не становятся частью команды."
+        },
+        {
+          "text": "Где хранится база SQLite?",
+          "options": [
+            "В одном файле",
+            "Только в облаке",
+            "В оперативной памяти всегда"
+          ],
+          "correct": 0,
+          "explanation": "Отдельный сервер не нужен."
+        },
+        {
+          "text": "Какая команда добавляет строку?",
+          "options": [
+            "INSERT",
+            "SELECT",
+            "CREATE"
+          ],
+          "correct": 0,
+          "explanation": "INSERT INTO ... VALUES."
+        },
+        {
+          "text": "Что делает WHERE?",
+          "options": [
+            "Фильтрует строки",
+            "Сортирует",
+            "Создаёт таблицу"
+          ],
+          "correct": 0,
+          "explanation": "Для сортировки есть ORDER BY."
+        }
+      ],
+      "task": "Напишите запрос: имена пользователей по алфавиту.",
+      "solution": "SELECT name FROM users ORDER BY name;",
+      "link": "https://learn.microsoft.com/ru-ru/dotnet/standard/data/sqlite/"
     }
   ],
-  "materials": "Полезные материалы:\n\n• Документация C#: https://learn.microsoft.com/ru-ru/dotnet/csharp/\n• Загрузка .NET: https://dotnet.microsoft.com/download"
+  "materials": "Полезные материалы:\n\n• Документация C#: https://learn.microsoft.com/ru-ru/dotnet/csharp/\n• Загрузка .NET: https://dotnet.microsoft.com/download\n• Telegram Bot API: https://core.telegram.org/bots/api\n• Библиотека Telegram.Bot: https://github.com/TelegramBots/Telegram.Bot\n• SQLite: https://sqlite.org/docs.html\n\nСсылка по конкретной теме есть под каждым уроком.",
+  "glossary": [
+    {
+      "term": "Алгоритм",
+      "definition": "Последовательность шагов для решения задачи"
+    },
+    {
+      "term": "Переменная",
+      "definition": "Именованное место для значения"
+    },
+    {
+      "term": "Тип данных",
+      "definition": "Определяет, какие значения и операции допустимы"
+    },
+    {
+      "term": "Компилятор",
+      "definition": "Переводит исходный код в промежуточный или машинный"
+    },
+    {
+      "term": "CLR",
+      "definition": "Среда выполнения .NET"
+    },
+    {
+      "term": "NuGet",
+      "definition": "Менеджер пакетов .NET"
+    },
+    {
+      "term": "Класс",
+      "definition": "Шаблон для создания объектов"
+    },
+    {
+      "term": "Объект",
+      "definition": "Экземпляр класса"
+    },
+    {
+      "term": "Метод",
+      "definition": "Именованный блок кода внутри типа"
+    },
+    {
+      "term": "Свойство",
+      "definition": "Член класса с доступом get и set"
+    },
+    {
+      "term": "Конструктор",
+      "definition": "Метод, вызываемый при создании объекта"
+    },
+    {
+      "term": "Наследование",
+      "definition": "Создание класса на основе другого"
+    },
+    {
+      "term": "Инкапсуляция",
+      "definition": "Сокрытие внутренних деталей"
+    },
+    {
+      "term": "Полиморфизм",
+      "definition": "Разное поведение при одном вызове"
+    },
+    {
+      "term": "Абстракция",
+      "definition": "Выделение существенных признаков"
+    },
+    {
+      "term": "Интерфейс",
+      "definition": "Набор членов, которые обязан реализовать тип"
+    },
+    {
+      "term": "Массив",
+      "definition": "Набор элементов фиксированной длины"
+    },
+    {
+      "term": "Коллекция",
+      "definition": "Объект для хранения группы элементов"
+    },
+    {
+      "term": "Исключение",
+      "definition": "Ошибка во время выполнения"
+    },
+    {
+      "term": "Рекурсия",
+      "definition": "Вызов методом самого себя"
+    },
+    {
+      "term": "Лямбда",
+      "definition": "Краткая запись безымянной функции"
+    },
+    {
+      "term": "LINQ",
+      "definition": "Запросы к данным средствами языка"
+    },
+    {
+      "term": "Асинхронность",
+      "definition": "Ожидание операций без блокировки"
+    },
+    {
+      "term": "Пространство имён",
+      "definition": "Группировка типов"
+    },
+    {
+      "term": "API",
+      "definition": "Набор правил взаимодействия программ"
+    },
+    {
+      "term": "Токен",
+      "definition": "Секретный ключ доступа к боту"
+    },
+    {
+      "term": "Long polling",
+      "definition": "Бот запрашивает обновления и ждёт ответа"
+    },
+    {
+      "term": "Webhook",
+      "definition": "Сервер сам присылает обновления на адрес бота"
+    },
+    {
+      "term": "SQL",
+      "definition": "Язык запросов к базам данных"
+    },
+    {
+      "term": "Репозиторий",
+      "definition": "Хранилище кода с историей изменений"
+    }
+  ]
 }
