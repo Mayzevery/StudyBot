@@ -170,6 +170,177 @@
           "explanation": "Конструктор задаёт начальное состояние."
         }
       ]
+    },
+    {
+      "id": "arrays",
+      "title": "Массивы и коллекции",
+      "lesson": "Массив хранит несколько значений одного типа, его длина не меняется:\nint[] marks = { 5, 4, 3 };\nИндексы начинаются с 0: marks[0] — первый элемент.\n\nList<T> — список, который может расти:\nvar names = new List<string>();\nnames.Add(\"Нурлан\");\n\nDictionary<TKey, TValue> — коллекция пар «ключ — значение».",
+      "questions": [
+        {
+          "text": "С какого индекса начинается массив?",
+          "options": [
+            "0",
+            "1",
+            "-1"
+          ],
+          "correct": 0,
+          "explanation": "Первый элемент имеет индекс 0."
+        },
+        {
+          "text": "Как узнать длину массива?",
+          "options": [
+            "Count()",
+            "Length",
+            "Size"
+          ],
+          "correct": 1,
+          "explanation": "У массива есть свойство Length."
+        },
+        {
+          "text": "Какой метод добавляет элемент в List<T>?",
+          "options": [
+            "Push",
+            "Insert без индекса",
+            "Add"
+          ],
+          "correct": 2,
+          "explanation": "Add добавляет элемент в конец списка."
+        },
+        {
+          "text": "Что хранит Dictionary?",
+          "options": [
+            "Только числа",
+            "Пары ключ и значение",
+            "Только строки"
+          ],
+          "correct": 1,
+          "explanation": "Значение находят по ключу."
+        },
+        {
+          "text": "Можно ли изменить длину созданного массива?",
+          "options": [
+            "Нет",
+            "Да, методом Add",
+            "Да, через Length"
+          ],
+          "correct": 0,
+          "explanation": "Для изменяемого размера используют List<T>."
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "title": "Методы",
+      "lesson": "Метод — это именованный блок кода, который можно вызывать много раз.\n\nint Sum(int a, int b)\n{\n    return a + b;\n}\n\nint result = Sum(2, 3);  // 5\n\nint — тип результата, a и b — параметры. Если метод ничего не возвращает, пишут void. Перегрузка — методы с одним именем и разными параметрами.",
+      "questions": [
+        {
+          "text": "Что пишут, если метод ничего не возвращает?",
+          "options": [
+            "null",
+            "void",
+            "empty"
+          ],
+          "correct": 1,
+          "explanation": "void означает отсутствие результата."
+        },
+        {
+          "text": "Какой оператор возвращает значение?",
+          "options": [
+            "return",
+            "break",
+            "yield break"
+          ],
+          "correct": 0,
+          "explanation": "return завершает метод и отдаёт результат."
+        },
+        {
+          "text": "Что такое параметры метода?",
+          "options": [
+            "Его результат",
+            "Имя класса",
+            "Входные данные"
+          ],
+          "correct": 2,
+          "explanation": "Параметры получают значения при вызове."
+        },
+        {
+          "text": "Что такое перегрузка методов?",
+          "options": [
+            "Одно имя, разные параметры",
+            "Разные имена, один код",
+            "Метод внутри цикла"
+          ],
+          "correct": 0,
+          "explanation": "Компилятор выбирает вариант по аргументам."
+        },
+        {
+          "text": "Что вернёт Sum(2, 3) из урока?",
+          "options": [
+            "23",
+            "5",
+            "6"
+          ],
+          "correct": 1,
+          "explanation": "Метод складывает два числа."
+        }
+      ]
+    },
+    {
+      "id": "errors",
+      "title": "Исключения",
+      "lesson": "Исключение — это ошибка во время выполнения программы.\n\ntry\n{\n    int x = int.Parse(\"abc\");\n}\ncatch (FormatException)\n{\n    Console.WriteLine(\"Это не число\");\n}\nfinally\n{\n    Console.WriteLine(\"Выполняется всегда\");\n}\n\nthrow — создать исключение самому.",
+      "questions": [
+        {
+          "text": "В каком блоке пишут опасный код?",
+          "options": [
+            "try",
+            "catch",
+            "finally"
+          ],
+          "correct": 0,
+          "explanation": "Ошибки из try перехватывает catch."
+        },
+        {
+          "text": "Какой блок обрабатывает ошибку?",
+          "options": [
+            "try",
+            "catch",
+            "throw"
+          ],
+          "correct": 1,
+          "explanation": "catch получает исключение."
+        },
+        {
+          "text": "Когда выполняется finally?",
+          "options": [
+            "Только при ошибке",
+            "Только без ошибки",
+            "И с ошибкой, и без"
+          ],
+          "correct": 2,
+          "explanation": "finally удобен для освобождения ресурсов."
+        },
+        {
+          "text": "Каким словом выбрасывают исключение?",
+          "options": [
+            "raise",
+            "error",
+            "throw"
+          ],
+          "correct": 2,
+          "explanation": "Например: throw new Exception();"
+        },
+        {
+          "text": "Что вызовет int.Parse(\"abc\")?",
+          "options": [
+            "FormatException",
+            "Вернёт 0",
+            "Вернёт null"
+          ],
+          "correct": 0,
+          "explanation": "Строка не является числом."
+        }
+      ]
     }
   ],
   "materials": "Полезные материалы:\n\n• Документация C#: https://learn.microsoft.com/ru-ru/dotnet/csharp/\n• Загрузка .NET: https://dotnet.microsoft.com/download"
